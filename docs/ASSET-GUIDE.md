@@ -65,7 +65,7 @@ docs/
 
 如需新增局部：放入 `public/assets/artifacts/taogui/`，在 `taogui.json` 的 `sections[].details[]` 中添加 `src`、`title`、`caption`、`alt`。图片查看器会自动提供放大、拖动和键盘关闭。
 
-### 2.3 数字人口播（待接入）
+### 2.3 数字人口播（已接入）
 
 当前没有视频、封面和字幕文件，也没有伪造的角色图片。保存位置：
 
