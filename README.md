@@ -87,7 +87,7 @@ subtitle.vtt          # 可选，UTF-8 的 WebVTT 字幕
 - **文物故事 · 从暗到亮**：以流口与把手局部作为故事页开场；数字 IP 被收进深色 9:16 屏幕，档案是一张逐渐亮起的旧纸。
 - **我的记忆 · 纸上来信**：保留上一站纸张、方形圆环节点与信笺邀请，器物图缩小为与文物连接的展签。
 - **系列图形**：玉琮的「外方内圆」作为良渚灵韵的品牌标记继续用于箭头、播放钮、关闭按钮、节点、应用图标与信笺方印；陶袋足鬶则新增「三足中空」「三足受火」两张解释图，作为本器物的图形母题。
-- **字体与色彩**：继续使用低饱和暗赭、墨金、烟玉与旧纸；宋体大标题 300–350 字重，宽字距、慢行距；黑体正文 380 字重。
+- **字体与色彩**：继续使用低饱和暗赭、墨金、烟玉与旧纸；汇文明朝体用于一级栏目与文化引言，思源宋体 Medium 用于二级栏目与文物名称，思源宋体 Regular 用于档案正文，思源黑体用于导航、参数、辅助说明与功能按钮。
 - **材质**：沿用 2026 视觉重构后的手工纸纤维与夯土分层纹理；纸张、土墙、颗粒、纹样全部为项目内本地资源。
 
 设计规范见 [docs/DESIGN-SYSTEM.md](docs/DESIGN-SYSTEM.md)。
@@ -115,7 +115,7 @@ subtitle.vtt          # 可选，UTF-8 的 WebVTT 字幕
 - **React 19 + TypeScript 5.8 + Vite 7**
 - 原生 CSS 变量设计系统（不使用 Tailwind）
 - **IndexedDB**（`idb`）保存记忆、媒体、信笺与草稿；存储键与上一站保持兼容，并按 `artifactSlug` 隔离
-- 自托管字体：Noto Serif SC、Noto Sans SC、Cormorant Garamond（Fontsource 变量字体）
+- 自托管字体：Noto Serif SC、Noto Sans SC（Fontsource 变量字体）与汇文明朝体本地子集（`src/assets/fonts/huiwen-mincho.woff`，719KB）
 - Lucide 线性图标 + 原创 SVG 几何系统、入口图标、符号与两张器物解释图
 - Canvas 2D 生成 2400px 宽的 3:4 信笺长图
 - GitHub Pages / Vercel / Netlify 部署配置；服务端 AI 代理（`server/letter.mjs`、`api/letter.js`）密钥只在服务端
@@ -310,6 +310,6 @@ https://feizhong278-ui.github.io/taodaizugui/
 - 陶袋足鬶图像、原始档案文字与「良渚灵韵」Logo 由项目方提供；原始文件保存在 `docs/source/`，权利归项目方所有。
 - 陶袋足鬶主图、局部图、透明裁切与优化版本是对项目方素材的处理，没有替换为其他馆藏素材。
 - 两张器物解释图、三足中空 / 受火示意、入口图标、系列图形与纸张/夯土/颗粒纹理为本项目原创设计或生成，明确标注为示意，不作为考古测绘、复原或实物替代。
-- 字体：Noto Serif SC、Noto Sans SC、Cormorant Garamond（SIL Open Font License，通过 `@fontsource-variable/*` 自托管）。
+- 字体：Noto Serif SC、Noto Sans SC（SIL Open Font License，通过 `@fontsource-variable/*` 自托管）；汇文明朝体由项目方提供，授权以项目方与字体权利人的约定为准。完整 OTF 保存在 `docs/source/fonts/`，上线使用覆盖站内文案的 1017 个汉字 + ASCII 子集，新增文案若缺少字形自动回退到思源宋体。
 - 图标：Lucide（ISC License）。
-- 除字体、图标库与项目方素材外，没有引用外部网络图片或字体素材。
+- 除自托管字体、图标库与项目方素材外，没有引用外部网络图片或字体素材。

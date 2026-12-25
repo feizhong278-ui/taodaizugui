@@ -191,7 +191,7 @@ function drawSeal(ctx: CanvasRenderingContext2D, x: number, y: number, char: str
   ctx.fillStyle = PAPER;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.font = '400 28px "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", serif';
+  ctx.font = '400 28px "Huiwen Mincho", "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", serif';
   ctx.fillText(char, x + 40, y + 42);
   ctx.restore();
 }
@@ -249,13 +249,16 @@ export async function renderLetterCanvas(
 ): Promise<HTMLCanvasElement> {
   const serif = '"Noto Serif SC Variable", "Noto Serif SC", "Songti SC", "STSong", serif';
   const sans = '"Noto Sans SC Variable", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif';
-  const latin = '"Cormorant Garamond Variable", "Cormorant Garamond", "Times New Roman", serif';
+  const ming = '"Huiwen Mincho", "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", serif';
+  const latin = sans;
 
   if (document.fonts?.load) {
     await Promise.all([
       document.fonts.load(`400 ${BODY_FONT_SIZE}px "Noto Serif SC Variable"`, options.content).catch(() => undefined),
-      document.fonts.load('400 28px "Noto Serif SC Variable"', options.type).catch(() => undefined),
-      document.fonts.load('500 14px "Cormorant Garamond Variable"', 'LIANGZHU').catch(() => undefined),
+      document.fonts.load('500 27px "Noto Serif SC Variable"', options.type).catch(() => undefined),
+      document.fonts.load('400 30px "Huiwen Mincho"', '时光信笺').catch(() => undefined),
+      document.fonts.load('400 21px "Huiwen Mincho"', '一器藏千年，一念存时光。').catch(() => undefined),
+      document.fonts.load('400 28px "Huiwen Mincho"', options.artifactName.slice(-1)).catch(() => undefined),
       document.fonts.load('400 16px "Noto Sans SC Variable"', options.memoryTitle).catch(() => undefined),
     ]);
   }
@@ -302,7 +305,7 @@ export async function renderLetterCanvas(
   });
 
   drawTextLine(ctx, '时光信笺', WIDTH - PAD_X, 128, {
-    font: `400 30px ${serif}`,
+    font: `400 30px ${ming}`,
     color: TEXT,
     align: 'right',
     spacing: '7px',
@@ -324,7 +327,7 @@ export async function renderLetterCanvas(
   ctx.restore();
 
   drawTextLine(ctx, LETTER_TYPE_LABEL[options.type], PAD_X, 296, {
-    font: `400 27px ${serif}`,
+    font: `500 27px ${serif}`,
     color: TEXT,
     spacing: '2px',
   });
@@ -376,7 +379,7 @@ export async function renderLetterCanvas(
   ctx.restore();
 
   drawTextLine(ctx, '一器藏千年，一念存时光。', PAD_X, height - 148, {
-    font: `400 21px ${serif}`,
+    font: `400 21px ${ming}`,
     color: MUTED,
     spacing: '2px',
   });
@@ -409,7 +412,7 @@ export async function renderLetterCanvas(
 
   drawSeal(ctx, WIDTH - PAD_X - 80, height - 152, options.artifactName.slice(-1));
   drawTextLine(ctx, options.artifactName, WIDTH - PAD_X - 104, height - 112, {
-    font: `400 18px ${serif}`,
+    font: `500 18px ${serif}`,
     color: TEXT,
     align: 'right',
     spacing: '1.5px',

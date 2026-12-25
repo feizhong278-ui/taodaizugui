@@ -63,7 +63,7 @@ export async function buildMemoryAlbumHtml(entry: MemoryEntry, artifactName: str
     margin: 0;
     background: #e2d7c3;
     color: #2b251d;
-    font-family: "Songti SC", "Noto Serif SC", "STSong", "SimSun", serif;
+    font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
     line-height: 1.95;
   }
   .sheet {
@@ -78,10 +78,10 @@ export async function buildMemoryAlbumHtml(entry: MemoryEntry, artifactName: str
   .top { display: flex; justify-content: space-between; gap: 20px; align-items: flex-start; border-bottom: 1px solid rgba(43,37,29,.24); padding-bottom: 22px; }
   .brand { display: flex; gap: 14px; align-items: center; }
   .brand strong { display: block; font-size: 24px; font-weight: 500; letter-spacing: .14em; }
-  .brand small { display: block; font-family: "Times New Roman", serif; font-size: 10px; letter-spacing: .2em; color: #6f6049; }
+  .brand small { display: block; font-family: "Noto Sans SC", "Noto Sans", "PingFang SC", sans-serif; font-size: 10px; letter-spacing: .2em; color: #6f6049; }
   .top .meta { text-align: right; font-size: 12px; color: #6f6049; letter-spacing: .04em; }
-  .kicker { font-family: "Times New Roman", serif; font-size: 11px; letter-spacing: .2em; color: #705a3a; margin: 38px 0 8px; }
-  h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 500; line-height: 1.4; letter-spacing: .06em; margin: 0; }
+  .kicker { font-family: "Noto Sans SC", "Noto Sans", "PingFang SC", sans-serif; font-size: 11px; letter-spacing: .2em; color: #705a3a; margin: 38px 0 8px; }
+  h1 { font-family: "Noto Serif SC", "Songti SC", serif; font-size: clamp(32px, 5vw, 48px); font-weight: 500; line-height: 1.4; letter-spacing: .06em; margin: 0; }
   .meta-line { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; color: #6a5c46; font-size: 13px; }
   .body { margin-top: 38px; border-top: 1px solid rgba(43,37,29,.16); padding-top: 32px; }
   .body p { margin: 0 0 1.1em; white-space: normal; font-size: 16px; color: #3a332a; line-height: 2; }
@@ -91,9 +91,9 @@ export async function buildMemoryAlbumHtml(entry: MemoryEntry, artifactName: str
   figcaption { padding-top: 9px; font-size: 12px; color: #6a5c46; }
   .note { color: #6f6049; }
   .letter { margin-top: 54px; padding: 30px; border: 1px solid rgba(140,107,53,.32); background: rgba(255,250,238,.38); position: relative; }
-  .seal { position: absolute; top: 26px; right: 26px; width: 46px; height: 46px; border: 1px solid #705a3a; display: flex; align-items: center; justify-content: center; background: #705a3a; color: #f4ede0; font-size: 22px; }
-  .letter h2 { font-size: 22px; font-weight: 400; margin: 0; letter-spacing: .08em; }
-  .letter-body { margin-top: 22px; color: #3a332a; }
+  .seal { position: absolute; top: 26px; right: 26px; width: 46px; height: 46px; border: 1px solid #705a3a; display: flex; align-items: center; justify-content: center; background: #705a3a; color: #f4ede0; font-family: "Huiwen Mincho", "Noto Serif SC", serif; font-size: 22px; }
+  .letter h2 { font-size: 22px; font-weight: 500; margin: 0; letter-spacing: .08em; }
+  .letter-body { margin-top: 22px; color: #3a332a; font-family: "Noto Serif SC", "Songti SC", serif; }
   .letter-body p { margin: 0 0 1em; font-size: 15px; line-height: 1.95; }
   .letter-note { margin: 22px 0 0; font-size: 11px; color: #6f6049; }
   .footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid rgba(43,37,29,.2); display: flex; justify-content: space-between; gap: 18px; color: #6f6049; font-size: 11px; }

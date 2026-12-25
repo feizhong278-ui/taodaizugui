@@ -2493,6 +2493,12 @@ input[type="time"] {
     font-size: 16px;
   }
 
+  /* The top navigation already carries the series number; dropping the
+     inline copy on phones keeps the name and the story link on one line. */
+  .memory-hero__artifact-name em {
+    display: none;
+  }
+
   .memory-hero__artifact-link {
     margin-left: auto;
     min-height: 44px;

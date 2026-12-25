@@ -2,8 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import '@fontsource-variable/noto-serif-sc';
 import '@fontsource-variable/noto-sans-sc';
-import '@fontsource-variable/cormorant-garamond';
-import '@fontsource-variable/cormorant-garamond/wght-italic.css';
+import './styles/fonts.css';
 import './styles/tokens.css';
 import './styles/base.css';
 import './styles/shared.css';
@@ -12,6 +11,7 @@ import './styles/story.css';
 import './styles/media.css';
 import './styles/memories.css';
 import './styles/letter.css';
+import './styles/typography.css';
 import App from './App';
 import { assetPath } from './utils/assets';
 

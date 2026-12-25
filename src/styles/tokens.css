@@ -75,9 +75,13 @@
   --line-light-faint: rgba(43, 37, 29, 0.07);
 
   /* — Typography — */
-  --font-display: "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
-  --font-body: "Noto Sans SC Variable", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --font-latin: "Cormorant Garamond Variable", "Cormorant Garamond", "Times New Roman", serif;
+  --font-ming: "Huiwen Mincho", "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-serif: "Noto Serif SC Variable", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-sans: "Noto Sans SC Variable", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-display: var(--font-serif);
+  --font-body: var(--font-sans);
+  /* The series is Chinese-first now: Latin labels follow the role's family. */
+  --font-latin: var(--font-sans);
 
   --fs-2xs: 0.625rem;
   --fs-xs: 0.6875rem;
@@ -96,9 +100,11 @@
   --fs-stat: clamp(2.25rem, 4vw, 3.75rem);
   --fs-number: clamp(3.5rem, 9vw, 7.5rem);
 
-  --weight-display: 320;
-  --weight-title: 380;
-  --weight-body: 380;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-display: 400;
+  --weight-title: 500;
+  --weight-body: 400;
 
   --leading-none: 1;
   --leading-display: 1.42;

@@ -6,7 +6,11 @@
 | --- | --- |
 | `陶袋足鬶-文物档案.docx` | 项目方提供的原始文物档案，含器物基本信息表与数字人口播文稿 |
 | `陶袋足鬶-原图.png` | 项目方提供的透明底实物图像，741×832 |
+| `fonts/Huiwen-mincho.otf` | 项目方提供的汇文明朝体完整字体；上线使用 `src/assets/fonts/huiwen-mincho.woff` 子集，源文件保留用于重新生成与溯源 |
 | `logo-original.png` | 项目方提供的「良渚灵韵」Logo 原图，488×181，透明底 |
+
+> 汇文明朝体完整字体保存在 `fonts/Huiwen-mincho.otf`；`src/assets/fonts/huiwen-mincho.woff` 是由其生成的网页子集（覆盖当前站内文案的 1017 个汉字 + ASCII/标点），不作为字体授权证明。
+>
 
 ## 已做处理
 
